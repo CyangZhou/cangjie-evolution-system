@@ -54,10 +54,10 @@
 ### 4.2 安装
 ```bash
 # 克隆仓库
-git clone <repository_url>
+git clone https://github.com/CyangZhou/cangjie-evolution-system.git
 
 # 进入目录
-cd <repository_name>
+cd cangjie-evolution-system
 
 # 确保 .trae 目录结构完整
 # 依赖安装（由各单字技能自检完成）
